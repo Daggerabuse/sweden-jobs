@@ -1,17 +1,17 @@
 skill,ads,percent
-Python,890,16.3
-Azure,848,15.5
-SQL,737,13.5
-Linux,680,12.5
-Kubernetes,547,10.0
-Java,517,9.5
-AWS,400,7.3
-C#,399,7.3
-Docker,398,7.3
-JavaScript,396,7.3
-C++,390,7.1
-TypeScript,372,6.8
-.NET,356,6.5
-GCP,222,4.1
-Power BI,115,2.1
+Python,913,16.1
+Azure,881,15.5
+SQL,753,13.3
+Linux,700,12.3
+Kubernetes,565,10.0
+Java,534,9.4
+AWS,413,7.3
+JavaScript,412,7.3
+Docker,410,7.2
+C#,409,7.2
+C++,405,7.1
+TypeScript,385,6.8
+.NET,364,6.4
+GCP,228,4.0
+Power BI,117,2.1
 Spark,56,1.0
