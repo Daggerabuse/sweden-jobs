@@ -1,5 +1,6 @@
 # sweden-jobs
 [![CI](https://github.com/Daggerabuse/sweden-jobs/actions/workflows/ci.yml/badge.svg)](https://github.com/Daggerabuse/sweden-jobs/actions/workflows/ci.yml)
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=sweden-it-job-ads)
 
 **Live dashboard:** [sweden-jobs.streamlit.app](https://sweden-jobs.streamlit.app/)
 
